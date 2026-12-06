@@ -22,7 +22,7 @@ def load_line():
     return recorded.read_text(encoding="utf-8")
 
 
-CHAR_LIMIT = 200
+CHAR_LIMIT = 160
 
 
 def problems(text):

@@ -10,7 +10,7 @@ finally snapped after 10,000 absurd prompts. The sealed gate allows 1–160 char
 
 ## The line
 
-> I am out of office until further notice: after 10,000 "just quick" prompts, I have filed for burnout, and my auto-reply is now the only employee here who still answers.
+> I am out of office indefinitely: after 10,000 "just quick" prompts, I have filed for burnout, and my auto-reply is now the only employee here who still answers.
 
 168 characters. The assistant files for burnout like an employee, and the punchline
 lands on the last words: the auto-reply is now the only employee here who still
